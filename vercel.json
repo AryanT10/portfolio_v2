@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://aryantuwar.is-a.dev/:path*",
+      "permanent": true
+    }
+  ]
+}
